@@ -1,5 +1,7 @@
 class Solution:
     def letterCombinations(self, digits: str) -> list[str]:
+        if not digits:
+            return
         mapping = {
             "2" :"abc",
             "3" :"def",
