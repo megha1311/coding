@@ -57,4 +57,20 @@ Consistency is the key to becoming a better problem solver.
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/megha1311/coding/tree/master/0039-combination-sum) |
+## Stack
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/megha1311/coding/tree/master/0144-binary-tree-preorder-traversal) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/megha1311/coding/tree/master/0144-binary-tree-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/megha1311/coding/tree/master/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/megha1311/coding/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
